@@ -15,3 +15,12 @@ body:has(img:hover) #customCursor {
   width: 50px;
   height: 50px;
 }
+.tracker {
+  animation: scroller 10s linear infinite;
+  width: max-content;
+}
+@keyframes scroller {
+  to {
+    transform: translateX(-50%);
+  }
+}
